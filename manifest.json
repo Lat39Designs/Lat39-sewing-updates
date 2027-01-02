@@ -1,7 +1,7 @@
 {
-  "version": "2.7.1",
+  "version": "2.7.2",
   "board": "esp32s3",
-  "size": 1276096,
-  "sha256": "97b7af2336f7757b0983bd910ea433cecb98da795f9558af55fa1055161a066d",
+  "size": 1279408,
+  "sha256": "f9cb32c0357e835efb402b3db5aae82addc67423c074f7e80a8970aa1130c174",
   "file": "firmware.bin"
 }
